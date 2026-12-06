@@ -26,6 +26,7 @@ def ambil_repo(username):
 
 
 def tampilkan_profil(data):
+    """Menampilkan informasi profil utama pengguna GitHub ke terminal."""
     print("\n=== Profil GitHub ===")
     print(f"Username     : {data.get('login')}")
     print(f"Nama         : {data.get('name')}")
@@ -36,6 +37,7 @@ def tampilkan_profil(data):
 
 
 def main():
+    """Menjalankan alur utama pencarian profil dan repository GitHub."""
     username = input("Masukkan username GitHub: ").strip()
     if not username:
         print("Username tidak boleh kosong.")
