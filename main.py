@@ -2,6 +2,7 @@ import requests
 
 
 def ambil_user(username):
+    """Mengambil data profil pengguna dari GitHub REST API."""
     url = f"https://api.github.com/users/{username}"
     try:
         respons = requests.get(url, timeout=10)
@@ -13,6 +14,7 @@ def ambil_user(username):
 
 
 def ambil_repo(username):
+    """Mengambil daftar repository publik pengguna dari GitHub REST API."""
     url = f"https://api.github.com/users/{username}/repos"
     try:
         respons = requests.get(url, timeout=10)
